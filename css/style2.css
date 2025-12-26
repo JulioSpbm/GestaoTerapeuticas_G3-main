@@ -1,0 +1,609 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+body.login-body {
+    background: url('../assets/imgs/login.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #ffffff;
+}
+
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    width: 350px;
+    background-color: #a3c9a8;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    gap: 15px;
+}
+
+.login-form h1 {
+    color: #1a4b4e;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.login-form button {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #1a4b4e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-form button:hover {
+    background-color: #163c3e;
+}
+
+.back-button {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #3c5e4d;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    color: #032122;
+}
+
+.error {
+    color: #ff6f61;
+    font-size: 14px;
+}
+
+.admin-geral-header {
+    background-color: #004d40;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.admin-geral-header h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.admin-geral-header p {
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+.menuInic {
+    background-color: #00796b;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.menuInic a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.menuInic a:hover {
+    color: #000000;
+}
+
+.menuInic .eu {
+    color: #000000;
+}
+
+.admin-geral-content {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.admin-geral-content h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00796b;
+}
+
+.admin-geral-content p {
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00796b;
+}
+
+.admin-geral {
+    background-color: #f4f4f9;
+}
+
+.admin-geral h1 {
+    color: #2c3e50;
+}
+
+.admin-geral nav ul li a {
+    color: #3498db;
+}
+
+.admin-lar {
+    background-color: #f9f9f9;
+}
+
+.admin-lar h1 {
+    color: #34495e;
+}
+
+.admin-lar nav ul li a {
+    color: #e74c3c;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f4f4f4;
+}
+
+.actions a {
+    margin-right: 10px;
+    text-decoration: none;
+    color: #00796b;
+}
+
+.form-container {
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.buttons a, .form-container button {
+    display: inline-block;
+    padding: 10px 15px;
+    text-decoration: none;
+    background-color: #00796b;
+    color: white;
+    border-radius: 5px;
+    margin-right: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.buttons a:hover, .form-container button:hover {
+    background-color: #074036;
+}
+
+.pag_inicial {
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.header_pag_inic {
+    background-color: #004d40;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header_pag_inic h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.header_pag_inic p {
+    font-size: 1rem;
+    margin-top: 5px;
+}
+
+.menu_pagInic {
+    background-color: #00796b;
+    display: flex;
+    justify-content: center;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.menu_pagInic a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.menu_pagInic a:hover {
+    color: #b2dfdb;
+}
+
+.menu_pagInic .eu {
+    color: #b2dfdb;
+}
+
+.container_destaques {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.container_destaques h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00796b;
+}
+
+.therapeutics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 0 auto;
+    padding: 20px;
+    max-width: 1200px;
+}
+
+.therapeutic-item {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.therapeutic-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.therapeutic-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 7%;
+    margin-bottom: 10px;
+}
+
+.therapeutic-item h3 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #004d40;
+}
+
+.therapeutic-item p {
+    font-size: 0.8rem;
+    color: #555;
+}
+
+footer {
+    background-color: #004d40;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: auto;
+}
+
+footer a {
+    color: #b2dfdb;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Estilo para a página do utente */
+.utente-container {
+    display: flex; 
+    align-items: center; 
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    gap: 20px; 
+}
+
+.utente-container img {
+    flex-shrink: 0; 
+    width: 200px;
+    height: 200px;
+    border-radius: 7%;
+    object-fit: cover;
+    margin-right: 20px;
+}
+
+.utente-details {
+    flex-grow: 1; 
+}
+
+.utente-details h2 {
+    font-size: 1.8rem;
+    color: #004d40;
+    margin-bottom: 10px;
+}
+
+.utente-details p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.utente-details p span {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Estilo do modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #f9f9f9;
+    margin: auto;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    text-align: center;
+    font-size: 1.5rem;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-actions button {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.form-actions button[type="submit"] {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.form-actions button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+.form-actions button[type="button"] {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.form-actions button[type="button"]:hover {
+    background-color: #c82333;
+}
+
+/* Botão de fechar */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+}
+
+/* Estilos para o Modal */
+#modalEditar {
+    display: none; 
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 9999; 
+    overflow: auto; 
+}
+
+/* Estilo do formulário dentro do modal */
+.modal-content {
+    position: relative;
+    background-color: #fff;
+    margin: 10% auto; 
+    padding: 20px;
+    width: 50%; 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.modal { 
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center; 
+}
+
+.modal-content { 
+    background: white;
+    padding: 20px; border-radius: 5px; max-width: 500px; width: 90%;
+}
+
+.close {
+    float: right;
+    font-size: 20px;
+    cursor: pointer; 
+}
+
+.container_destaques #btnCriarTerapetutica {
+    background-color: #4CAF50; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 5px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    transition: background-color 0.3s, transform 0.2s; 
+}
+
+.container_destaques #btnCriarTerapetutica:hover {
+    background-color: #45a049; 
+    transform: scale(1.05); 
+}
+
+.container_destaques #btnCriarTerapetutica:focus {
+    outline: none; 
+}
+
+.container_destaques #btnCriarTerapetutica:active {
+    background-color: #388e3c; 
+    transform: scale(0.98); 
+}
+
+.container_destaques #voltar-btn {
+    background-color: #4CAF50; 
+    color: white; 
+    padding: 10px 20px; 
+    border: none; 
+    border-radius: 5px; 
+    font-size: 16px; 
+    cursor: pointer; 
+    transition: background-color 0.3s, transform 0.2s; 
+}
+
+.container_destaques #voltar-btn:hover {
+    background-color: #45a049; 
+    transform: scale(1.05); 
+}
+
+.container_destaques #voltar-btn:focus {
+    outline: none; 
+}
+
+.container_destaques #voltar-btn:active {
+    background-color: #388e3c; 
+    transform: scale(0.98); 
+}
+
+.div-terapeutica{
+    display: flex;
+}
+
+.div-terapeutica img {
+    flex-shrink: 0; 
+    width: 200px;
+    height: 200px;
+    border-radius: 7%;
+    object-fit: cover;
+    margin-right: 20px; 
+}
